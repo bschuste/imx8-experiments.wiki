@@ -33,6 +33,10 @@ repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linu
 `
 
 `repo sync`
+Alternatively, the installation of all packages for the hovergames 8mmnavq platform can be initiated through:
+
+`repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linux-zeus -m imx-5.4.24-2.1.0_hovergames.xml`
+
 
 This is the content of imx8-bsp
 
