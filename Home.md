@@ -40,15 +40,26 @@ Here is the content of the `sources` folder:
 
 
 `base`
+
 `meta-browser`
+
 `meta-freescale`
+
 `meta-freescale-3rdparty`
+
 `meta-freescale-distro`
+
 `meta-imx`
+
 `meta-openembedded`
+
 `meta-qt5`
+
 `meta-rust`
+
 `meta-somlabs`
+
 `meta-timesys`
+
 `poky`                           Holds all the build commands like bitbake
 
