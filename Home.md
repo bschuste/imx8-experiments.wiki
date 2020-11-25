@@ -1,0 +1,31 @@
+Welcome to the imx8-experiments wiki!
+
+# Scope
+This wiki describes how to setup a Yocto build environment for a specific imx8 machine and configure it to provide various applications.
+Experiments have run on an [Emcraft 8MMNavQ Starter Kit](https://emcraft.com/products/1125)
+
+# Build Environment
+
+Use a Ubuntu 18.04.5 host to install all packages necessary for the build, make sure that at least 180GB of hard disk space is available.
+In a terminal, run the following command:
+
+`
+sudo apt-get install repo gawk wget git diffstat unzip texinfo gcc-multilib build-essential chrpath socat libsdl1.2-dev xterm sed cvs subversion coreutils texi2html docbook-utils python-pysqlite2 help2man make gcc g++ desktop-file-utils libgl1-mesa-dev libglu1-mesa-dev mercurial autoconf automake groff curl lzop asciidoc u-boot-tools
+`
+
+Make sure to configure git with your name and email address otherwise packages only available through git won't be fetched and the related recipe will fail.
+
+
+`git config --global user.email "<you@example.com"`
+
+`git config --global user.name "First Last"`
+
+
+The build infrastructure itself requires a large amount of packages and is best installed using the utility `repo`
+Initiate the installation using the following instruction. The git repositories are maintained by NXP.
+
+`
+repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linux-zeus -m imx-5.4.3-2.0.0.xml
+`
+
+`repo sync`
