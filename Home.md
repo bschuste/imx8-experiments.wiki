@@ -31,6 +31,7 @@ The git repositories are maintained by NXP. Initiate the installation under a ne
 `
 repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linux-zeus -m imx-5.4.3-2.0.0.xml
 `
+(-b for branch and -m for manifest file)
 
 `repo sync`
 
@@ -40,7 +41,12 @@ Alternatively, the installation of all packages for the hovergames 8mmnavq platf
 
 `repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linux-zeus -m imx-5.4.24-2.1.0_hovergames.xml`
 
-(-b for branch and -m for manifest file)
+`repo sync`
+
+###  Create the `build` folder and setup the shell environment
+
+`DISTRO=fsl-imx-xwayland MACHINE=imx8mmnavq source sources/meta-nxp-hovergames/tools/setup-hovergames -b build`
+
 
 ## Build Structure
 
@@ -90,6 +96,3 @@ Here is the content of the `sources` folder:
 
 > `poky`                           Holds all the build commands like bitbake
 
-## Create the build/ folder and setup the shell environment
-
-`DISTRO=fsl-imx-xwayland MACHINE=imx8mmnavq source sources/meta-nxp-hovergames/tools/setup-hovergames -b build`
