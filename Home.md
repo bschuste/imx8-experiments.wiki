@@ -29,3 +29,10 @@ repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linu
 `
 
 `repo sync`
+
+Any custom layer will be installed under the directory `sources`, for example, retrieve the machine specific layer from hover games and install it there:
+
+`cd sources`
+
+`git clone -b zeus https://github.com/SoMLabs/imx-meta-somlabs.git meta-somlabs`
+
