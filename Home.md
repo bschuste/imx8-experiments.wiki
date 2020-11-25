@@ -47,6 +47,10 @@ Alternatively, the installation of all packages for the hovergames 8mmnavq platf
 
 `DISTRO=fsl-imx-xwayland MACHINE=imx8mmnavq source sources/meta-nxp-hovergames/tools/setup-hovergames -b build`
 
+### Setup the shell environment to use the existing `build` folder
+This is the way to setup the shell once the build folder has been created, so that DISTRO and MACHINE are properly defined.
+
+`source setup-environment build`
 
 ## Build Structure
 
