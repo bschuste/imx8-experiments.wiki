@@ -22,13 +22,30 @@ Make sure to configure git with your name and email address otherwise packages o
 
 
 The build infrastructure itself requires a large amount of packages and is best installed using the utility `repo`
-Initiate the installation using the following instruction. The git repositories are maintained by NXP.
+The git repositories are maintained by NXP. Initiate the installation under a newly created directory using the following instructions. 
+
+`mkdir imx8-bsp`
+
+`cd imx8-bsp`
 
 `
 repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linux-zeus -m imx-5.4.3-2.0.0.xml
 `
 
 `repo sync`
+
+This is the content of imx8-bsp
+
+> `imx-setup-release.sh`
+
+> `README`
+
+> `README-IMXBSP`
+
+> `setup-environment`
+
+> `sources`
+
 
 Any custom layer will be installed under the directory `sources`, for example, retrieve the machine specific layer from hover games and install it there:
 
@@ -39,27 +56,27 @@ Any custom layer will be installed under the directory `sources`, for example, r
 Here is the content of the `sources` folder:
 
 
-`base`
+> `base`
 
-`meta-browser`
+> `meta-browser`
 
-`meta-freescale`
+> `meta-freescale`
 
-`meta-freescale-3rdparty`
+> `meta-freescale-3rdparty`
 
-`meta-freescale-distro`
+> `meta-freescale-distro`
 
-`meta-imx`
+> `meta-imx`
 
-`meta-openembedded`
+> `meta-openembedded`
 
-`meta-qt5`
+> `meta-qt5`
 
-`meta-rust`
+> `meta-rust`
 
-`meta-somlabs`
+> `meta-somlabs`
 
-`meta-timesys`
+> `meta-timesys`
 
-`poky`                           Holds all the build commands like bitbake
+> `poky`                           Holds all the build commands like bitbake
 
