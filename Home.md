@@ -34,11 +34,15 @@ repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linu
 
 `repo sync`
 
+## Hovergames Build layers
+
 Alternatively, the installation of all packages for the hovergames 8mmnavq platform can be initiated through:
 
 `repo init -u https://source.codeaurora.org/external/imx/imx-manifest -b imx-linux-zeus -m imx-5.4.24-2.1.0_hovergames.xml`
 
 (-b for branch and -m for manifest file)
+
+## Build Structure
 
 This is the content of imx8-bsp
 
@@ -86,3 +90,6 @@ Here is the content of the `sources` folder:
 
 > `poky`                           Holds all the build commands like bitbake
 
+## Create the build/ folder and setup the shell environment
+
+`DISTRO=fsl-imx-xwayland MACHINE=imx8mmnavq source sources/meta-nxp-hovergames/tools/setup-hovergames -b build`
